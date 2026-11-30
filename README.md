@@ -2,6 +2,10 @@
 
 An interactive customer segmentation and analytics portfolio project built with Python, scikit-learn, Plotly, and Streamlit. Use the included Mall Customers sample or upload a compatible CSV.
 
+## Live demo
+
+[Open the Customer Intelligence dashboard](https://customer-intelligence-revenue-optimization-systems.streamlit.app/)
+
 ## Features
 
 - **Interactive dashboard:** upload data, choose a spending cutoff and segment count, explore customer groups, filter customer records by segment, age, and gender, and download results. Analysis is cached while you explore, so filter changes do not retrain models.
