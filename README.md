@@ -48,7 +48,7 @@ The dashboard opens with the bundled sample data. Upload a CSV with `Age`, `Annu
 ## Run the reproducible CLI analysis
 
 ```bash
-python customer_intelligence.py
+python analytics.py
 ```
 
 Optional parameters:
@@ -69,8 +69,9 @@ The dataset has no transactions over time, revenue outcomes, or churn labels. Th
 ## Project files
 
 ```text
-dashboard.py                 Streamlit dashboard
-customer_intelligence.py     Analysis and CLI implementation
+customer_intelligence.py     Streamlit Cloud entry point
+dashboard.py                 Interactive dashboard interface
+analytics.py                 Analysis and CLI implementation
 Mall_Customers.csv           Bundled example data
 requirements.txt             Python dependencies
 outputs/                     Generated results
