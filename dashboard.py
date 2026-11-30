@@ -9,7 +9,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from customer_intelligence import (
+from analytics import (
     AGE,
     INCOME,
     REQUIRED_COLUMNS,
