@@ -54,8 +54,8 @@ python analytics.py
 Optional parameters:
 
 ```bash
-python customer_intelligence.py --data path/to/customers.csv --output-dir results
-python customer_intelligence.py --low-spending-threshold 35
+python analytics.py --data path/to/customers.csv --output-dir results
+python analytics.py --low-spending-threshold 35
 ```
 
 The CLI writes `customer_analysis.png`, `customer_segments.csv`, `segment_profile.csv`, `spending_predictions.csv`, and `model_comparison.csv` to `outputs/` by default.
