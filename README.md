@@ -47,12 +47,6 @@ The dashboard opens with the bundled sample data. Upload a CSV with `Age`, `Annu
 python customer_intelligence.py
 ```
 
-The legacy filename still works:
-
-```bash
-python "CUSTOMER INTELLIGENC.py"
-```
-
 Optional parameters:
 
 ```bash
@@ -73,7 +67,6 @@ The dataset has no transactions over time, revenue outcomes, or churn labels. Th
 ```text
 dashboard.py                 Streamlit dashboard
 customer_intelligence.py     Analysis and CLI implementation
-CUSTOMER INTELLIGENC.py      Legacy command entry point
 Mall_Customers.csv           Bundled example data
 requirements.txt             Python dependencies
 outputs/                     Generated results
